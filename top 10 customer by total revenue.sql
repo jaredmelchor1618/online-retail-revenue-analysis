@@ -1,6 +1,5 @@
 /*
-Query 4, customers: top 10 customers by total revenue, biggest first. 
-Leave out rows where customer_id is NULL (hint: IS NOT NULL). Check: the #1 customer should be well over £100K. Post the top 5.
+ top 10 customers by total revenue, biggest first. 
 */
 select
 	customer_id,

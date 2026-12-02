@@ -2,7 +2,8 @@
 
 **Question:** Where does revenue come from (products, countries, customers), and how does it change month to month?
 
-Dashboardretail.png.
+<img width="1439" height="791" alt="Dashboardretail png" src="https://github.com/user-attachments/assets/c421ca39-5449-49e9-b239-c4b15e27f1ec" />
+
 ## Data
 UCI Online Retail II (https://archive.ics.uci.edu/dataset/502/online+retail+ii): 1,067,371 transactions from a UK-based online gift retailer, Dec 2009 to Dec 2011.
 

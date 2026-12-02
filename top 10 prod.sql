@@ -1,6 +1,5 @@
 /*
-Show the description and total revenue, biggest first. 
-Hint: you already know SUM and GROUP BY; you'll need LIMIT too
+Show the description and total revenue
 */
 select
 	stock_code,
